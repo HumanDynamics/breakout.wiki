@@ -8,4 +8,6 @@
 
 * Notional roadmap
 
+* Setting up and testing hangouts (links)
+
 * Other things... 
