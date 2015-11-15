@@ -4,6 +4,12 @@
 
 * Jason Walth's Prototype Google Hangout Code
 
+# Other Code
+
+* Dazza's [API-based event and session workflow](http://law.mit.edu/FlowScape)
+
+* Sched.org API wrapper to provision sessions/participants at large scale 
+
 # Project Stuff
 
 * Notional roadmap
