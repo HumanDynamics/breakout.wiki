@@ -41,9 +41,9 @@ This will set `params.query` on the server side to:
 For more information, visit [the REST readme for Feathers 2.0.0](http://docs.feathersjs.com/rest/readme.html).
 
 
-### GET `/meetings`
-Returns all meetings recorded by the system, or a set of meetings that match the query parameters.
-Meetings include historical and real-time data. 
+### `/meetings`
+All meetings recorded by the system, or a set of meetings that match the query parameters.
+Meetings include historical and real-time data.
 
 
 #### Parameters
